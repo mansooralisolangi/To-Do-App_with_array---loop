@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO APP BY MANSOOR ALI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="app-card">
+            <div class="header">
+                <div class="header-left">
+                    <h1><i class="fas fa-tasks"></i> To-Do App</h1>
+                </div>
+            </div>
+
+            <form class="input-section" onsubmit="todofunction(event)">
+                <div class="input-group">
+                    <input type="text" class="todo_value" placeholder="Enter here value" required>
+                    <button type="submit" class="btn-add">
+                        <i class="fas fa-plus"></i> Add
+                    </button>
+                </div>
+            </form>
+
+            <div id="todo-list">
+            </div>
+
+            <div class="footer">
+                <div class="filters">
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
+<script src="app.js"></script>
+
+
+
+
