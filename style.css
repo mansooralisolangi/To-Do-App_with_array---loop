@@ -710,27 +710,4 @@
             }
         }
 
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --card-bg: rgba(26, 32, 44, 0.95);
-                --text-title: #f7fafc;
-                --text-main: #e2e8f0;
-                --text-muted: #a0aec0;
-                --card-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 10px 20px rgba(0, 0, 0, 0.2);
-            }
-            
-            .input-group {
-                background: rgba(45, 55, 72, 0.9);
-                border-color: rgba(74, 85, 104, 0.8);
-            }
-            
-            .todo-item {
-                background: rgba(45, 55, 72, 0.9);
-                border-color: rgba(74, 85, 104, 0.8);
-            }
-            
-            .btn-action {
-                background: rgba(74, 85, 104, 0.8);
-            }
-        }
-    
+       
